@@ -21,25 +21,25 @@ The dataset simulates transactions from a pizza store (similar to Pizza Hut), an
 ---
 
 ### 🧰 Tools and Technologies Used
-| Tool / Technology | Purpose |
-|--------------------|----------|
-| **MySQL / SQL Workbench** | Database creation, query execution |
-| **Microsoft Excel** | Data cleaning and format fixing |
-| **Python (optional)** | Quick data preview using pandas |
-| **GitHub** | Version control and project hosting |
+|     Tool / Technology     |              Purpose                |
+|---------------------------|-------------------------------------|
+| **MySQL / SQL Workbench** | Database creation, query execution  |
+| **Microsoft Excel**       | Data cleaning and format fixing     |
+| **Python (optional)**     | Quick data preview using pandas     |
+| **GitHub**                | Version control and project hosting |
 
 ---
 
 ### 📂 Datasets Used
 The project uses five CSV files and one SQL script:
 
-| File Name | Description |
-|------------|-------------|
-| `orders.csv` | Contains order details such as order_id, date, and time |
-| `order_details.csv` | Includes pizza_id and quantity for each order |
-| `pizzas.csv` | Contains pizza_id, pizza_type_id, size, and price |
-| `pizza_types.csv` | Describes pizza types (name, category) |
-| `Main.sql` | All SQL queries for analysis, including table creation and insights |
+|   File Name         |                         Description                                 |
+|---------------------|---------------------------------------------------------------------|
+| `orders.csv`        | Contains order details such as order_id, date, and time             |
+| `order_details.csv` | Includes pizza_id and quantity for each order                       |
+| `pizzas.csv`        | Contains pizza_id, pizza_type_id, size, and price                   |
+| `pizza_types.csv`   | Describes pizza types (name, category)                              |
+| `Main.sql`          | All SQL queries for analysis, including table creation and insights |
 
 ---
 
@@ -94,14 +94,16 @@ Some of the insights generated from the dataset include:
 
 ---
 
-### 🖼️ Screenshots
-Include screenshots of:
-- MySQL Workbench table views  
-- Query outputs (like total orders, top pizzas, etc.)  
-- Charts or visuals if any (optional)
-
-*(Example folders: `screenshots/` or `results/`)*
-
----
-
 ### 📁 Project Structure
+Pizza-Sales-Analysis/
+│
+├── datasets/
+│ ├── orders.csv
+│ ├── order_details.csv
+│ ├── pizzas.csv
+│ ├── pizza_types.csv
+│
+├── Main.sql
+├── README.md
+└── Report/
+└── Pizza_Sales_Analysis_Report.pdf
